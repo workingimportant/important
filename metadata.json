@@ -1,0 +1,6 @@
+{
+  "name": "Kisan Alert",
+  "description": "AI, IoT, and satellite-powered agriculture platform for smart irrigation, crop recommendations, dry-spell prediction, and multilingual voice expert assistance.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
